@@ -1,0 +1,2 @@
+REQUEST_ID_HEADER = "X-Request-ID"
+ORGANIZATION_ID_HEADER = "X-Organization-ID"
